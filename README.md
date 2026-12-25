@@ -1,6 +1,6 @@
 # airBaltic livery for the Diamond DA62
 
-This fictional airBaltic livery (ES-DAZ) is designed for the [Aerobask Diamond DA62](https://aerobask.com/da62.php) in X-Plane 12. You can also browse [community liveries for the Diamond DA42 NG](https://forums.x-plane.org/forums/topic/281505-diamond-da42ng-community-liveries-here/).
+This fictional airBaltic livery (ES-DAZ) is designed for the [Aerobask Diamond DA62](https://aerobask.com/da62.php) in X-Plane 12.
 
 [![Diamond DA62 in the airBaltic ES-DAZ livery](livery.jxl)](livery.jxl)
 
