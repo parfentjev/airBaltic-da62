@@ -1,0 +1,9 @@
+FROM docker.io/library/debian:trixie
+
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends gimp python3-gi gir1.2-gimp-3.0 \
+    && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /work
+COPY export.py .
+CMD ["gimp-console", "--new-instance", "--no-interface", "--batch-interpreter=python-fu-eval", "--batch=exec(open('export.py').read())", "--quit"]
